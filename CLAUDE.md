@@ -44,7 +44,7 @@ Edit [_config.yml](_config.yml) rather than [index.html](index.html). The HTML t
 
 ## Ruby Version
 
-Ruby 4.0.7 (pinned in [.ruby-version](.ruby-version)).
+Ruby 4.0.10 (pinned in [.ruby-version](.ruby-version)).
 
 ## Commit & Pull Request Guidelines
 

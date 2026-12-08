@@ -25,7 +25,7 @@ Personal portfolio website built with Jekyll, based on the [front-cover](https:/
 3. Install Ruby (version specified in `.ruby-version`)
 
    ```sh
-   rbenv install 4.0.7
+   rbenv install 4.0.10
    ```
 
 4. Install [Jekyll](https://github.com/jekyll/jekyll)
